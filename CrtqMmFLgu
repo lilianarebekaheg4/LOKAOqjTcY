@@ -1,0 +1,11 @@
+import random
+
+items = ["apple", "banana", "orange", "grape", "watermelon"]
+prices = [2.5, 1.8, 3.0, 2.2, 4.5]
+
+for i in range(5):
+    item_index = random.randint(0, 4)
+    quantity = random.randint(1, 10)
+    total_price = prices[item_index] * quantity
+
+    print(f"Buy {quantity} {items[item_index]} for ${total_price}")
